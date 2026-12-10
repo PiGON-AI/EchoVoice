@@ -46,12 +46,16 @@ regardless of this file.
   CMUdict (BSD) — see THIRD_PARTY_NOTICES.md; since 1.2.0 three Halloween
   voices, Witch, Pumpkin and Ghost, each a pinned blend of two Kokoro voices
   from the same release with an effect recipe applied at serving time in
-  core and a short sound played after every reply, the three sounds bundled
-  as media/halloween/*.wav under the Pixabay Content License, credited in
-  THIRD_PARTY_NOTICES.md, switch echovoice.halloween.endSound; since 1.3.0
-  three Thanksgiving voices built the same way, Pilgrim, Pumpkin and Turkey,
-  the Turkey with a gobble 0.5 s after his last word under the same licence
-  and switch; seasonal voices never expire, and the season that is on sorts
+  core and a short sound played after every reply (Pixabay Content License,
+  credited in THIRD_PARTY_NOTICES.md, switch echovoice.halloween.endSound);
+  since 1.3.0 three Thanksgiving voices built the same way, Pilgrim, Pumpkin
+  and Turkey, the Turkey with a gobble 0.5 s after his last word; since 1.4.0
+  three Christmas voices, Santa, the Elf and Blitzen, each with its sound
+  bundled (season December 1 through January 1), and the Halloween and
+  Thanksgiving sounds are no longer in the package (they will return as
+  season packs), so those voices speak without them; also since 1.4.0 Milo
+  is quiet during an EchoLive call (echovoice.callState) and ElevenLabs
+  reads replies over 500 characters in pieces; seasonal voices never expire, and the season that is on sorts
   first in the pickers), Piper (free local neural TTS,
   Windows and Linux only — not offered on macOS, where the upstream build is
   defective; engine and models downloaded once from pinned, SHA-256-verified

@@ -88,12 +88,19 @@ Codex, Gemini and Kimi each sound like themselves.
 - **The seasonal voices** are Kokoro voices picked like any other: status-bar
   menu → *Per-partner voices*. Halloween (1.2.0): `halloween_witch`,
   `halloween_pumpkin`, `halloween_ghost`. Thanksgiving (1.3.0):
-  `thanksgiving_pilgrim`, `thanksgiving_pumpkin`, `thanksgiving_turkey`. The
+  `thanksgiving_pilgrim`, `thanksgiving_pumpkin`, `thanksgiving_turkey`.
+  Christmas (1.4.0, on December 1 through January 1): `christmas_santa`,
+  `christmas_elf`, `christmas_blitzen`. The
   season that is on sits at the top; the others are in one group below the
   everyday voices, and none of them expire. They need the Kokoro model like
-  every Kokoro voice. The Witch, the Halloween Pumpkin, the Ghost and the
-  Turkey end every reply with a sound; `echovoice.halloween.endSound = false`
-  keeps the voices and drops the sounds. With EchoAvatar, Milo wears the
+  every Kokoro voice. Santa, the Elf and Blitzen end every reply with a sound;
+  `echovoice.halloween.endSound = false` keeps the voices and drops the
+  sounds. Since 1.4.0 the Halloween and Thanksgiving voices speak without
+  their sounds (those return later as season packs); that's expected.
+- **During an EchoLive call Milo is quiet** (1.4.0): partners' replies
+  aren't read aloud in any window until the call ends, and aren't saved for
+  later. That's not a bug. If EchoLive closed without ending the call, it
+  lifts within three minutes. With EchoAvatar, Milo wears the
   costume of the voice that is speaking; a partner-only pick dresses him too.
 - **After installing a dev or same-version VSIX, reload the window** before
   testing; the old code keeps running until then.

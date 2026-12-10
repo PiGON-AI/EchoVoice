@@ -14,7 +14,7 @@ Built for **Claude Code**, **Codex CLI**, **Gemini / Antigravity**, and **Kimi C
 
 - 🔊 **Speaks new responses automatically** — watches your partners' conversation transcripts and reads each new reply aloud.
 - 🎙️ **Six voices to choose from.** Cloud voices with your own key: ElevenLabs, Fish Audio and OpenAI. Best free and private, and the default we recommend: Kokoro. On a Mac the choices are Kokoro, the three cloud voices and the system voices; Piper is Windows and Linux.
-  - **Kokoro** (recommended) — free, local, and the most natural of the free options. Twenty-nine voices (US / UK, male and female), plus six seasonal voices, three for Halloween and three for Thanksgiving (below). They share one model that downloads once, 92 MB, and EchoVoice asks before spending a byte; after that it's offline, and each extra voice is half a megabyte. Runs the same on Windows, macOS (Intel and Apple Silicon), and Linux. **It works your CPU**: on a modern machine it flows; on an older or smaller one, long replies can pause between sentences while the next one is made — see *Kokoro and your machine* in the FAQ before you decide it's broken. It isn't; it's the machine.
+  - **Kokoro** (recommended) — free, local, and the most natural of the free options. Twenty-nine voices (US / UK, male and female), plus nine seasonal voices, three each for Halloween, Thanksgiving and Christmas (below). They share one model that downloads once, 92 MB, and EchoVoice asks before spending a byte; after that it's offline, and each extra voice is half a megabyte. Runs the same on Windows, macOS (Intel and Apple Silicon), and Linux. **It works your CPU**: on a modern machine it flows; on an older or smaller one, long replies can pause between sentences while the next one is made — see *Kokoro and your machine* in the FAQ before you decide it's broken. It isn't; it's the machine.
   - **Piper** (Windows and Linux) — free, local, *neural*, and much lighter on the machine: about 150 MB of memory while it speaks against Kokoro's 600 MB to 1 GB, and a sentence is made in a fraction of the time. Ten voices (US / UK / Scottish); the engine is 39 MB and each voice you pick is 63 to 121 MB, so on disk it is *not* the smaller choice — see *What it costs* below. The right pick for a slower machine. **Not offered on macOS:** the published Mac build never ran there (it is missing the libraries it needs), so a Mac speaks with Kokoro, and a Mac's own system voices are the light option.
   - **System voices** — free, offline, works out of the box (robotic on some systems). Also the automatic fallback if a local engine can't run, so you still hear your partner.
   - **ElevenLabs** — bring your own API key and voice ID for premium/cloned voices. The key is stored in VS Code's encrypted SecretStorage, never in settings files.
@@ -34,12 +34,13 @@ Built for **Claude Code**, **Codex CLI**, **Gemini / Antigravity**, and **Kimi C
 
 ## Seasonal voices
 
-Six voices for the holidays, in *Per-partner voices* and *Choose Kokoro Voice*. Give one to a partner, or to Milo himself. Each is a blend of two Kokoro voices with its effect applied as it speaks, tuned by ear in a listening lab, not by numbers, and each has a play button so you can hear it first. The season that's on sits at the top of the list; the others wait in one group below the everyday voices. A seasonal voice never expires: the one you picked keeps speaking all year.
+Nine voices for the holidays, in *Per-partner voices* and *Choose Kokoro Voice*. Give one to a partner, or to Milo himself. Each is a blend of two Kokoro voices with its effect applied as it speaks, tuned by ear in a listening lab, not by numbers, and each has a play button so you can hear it first. The season that's on sits at the top of the list; the others wait in one group below the everyday voices. A seasonal voice never expires: the one you picked keeps speaking all year.
 
-- **Thanksgiving:** the **Pilgrim** (an old man's voice), the **Pumpkin** (warm and gentle) and the **Turkey**, who gobbles half a second after his last word.
-- **Halloween:** the **Witch** (thin and sharp, a flutter at the edges), the **Pumpkin** (low and hollow, with a growl) and the **Ghost** (wavering in a cold hall). The Witch cackles at the end of every reply, the Pumpkin laughs, the Ghost leaves a haunted hush.
+- **Christmas:** **Santa**, the **Elf** and **Blitzen** the reindeer, each ending every reply with a sound of their own. Christmas runs from December 1 through New Year's Day.
+- **Thanksgiving:** the **Pilgrim** (an old man's voice), the **Pumpkin** (warm and gentle) and the **Turkey**.
+- **Halloween:** the **Witch** (thin and sharp, a flutter at the edges), the **Pumpkin** (low and hollow, with a growl) and the **Ghost** (wavering in a cold hall).
 
-`echovoice.halloween.endSound` turns the end sounds off (the Turkey's gobble too) and keeps the voices. With EchoAvatar, Milo wears the costume of the voice that's speaking.
+The Halloween and Thanksgiving end sounds (the Witch's cackle, the Pumpkin's laugh, the Ghost's hush, the Turkey's gobble) left the package in 1.4.0 to keep it light, and will come back as season packs; until then those voices speak without them, and their ▶ samples still end with them. `echovoice.halloween.endSound` turns the end sounds off and keeps the voices. With EchoAvatar, Milo wears the costume of the voice that's speaking.
 
 ## The free voices, and the work behind them
 
@@ -144,7 +145,7 @@ EchoVoice uses OpenAI's live model (`gpt-realtime-2.1-mini`), told to read each 
 | `echovoice.openai.longReplies` | `summarize` | OpenAI and long replies: `summarize` ("In short: …") or `read` word for word |
 | `echovoice.openai.model` | `gpt-realtime-2.1-mini` | OpenAI live model |
 | `echovoice.kokoro.voices` | `{}` | Per-partner Kokoro voices — easiest from the menu → *Per-partner voices*. The key `milo` is Milo's own voice: he keeps one, in whichever engine's list holds it, and the menu clears the others when you pick |
-| `echovoice.halloween.endSound` | `true` | The Halloween voices end every reply with their sound; off keeps the voice without the sound |
+| `echovoice.halloween.endSound` | `true` | The seasonal voices with a sound (Santa, the Elf, Blitzen) end every reply with it; off keeps the voice without the sound |
 | `echovoice.piper.voices` | `{}` | Per-partner Piper voices, e.g. `{ "codex": "en_US-bryce-medium" }` |
 | `echovoice.elevenlabs.voices` | `{}` | Per-partner ElevenLabs voice IDs |
 | `echovoice.fishaudio.voices` | `{}` | Per-partner Fish Audio voice IDs |
@@ -176,7 +177,7 @@ Measured, not guessed — on a 24-core laptop running Windows 11, on 2026-09-23,
 
 | What | Size | When |
 |---|---|---|
-| EchoVoice itself | 8.3 MB to download, about 24 MB on disk (1.1 MB of it is the voice samples) — 13.5 MB of it is the neural runtime, 6 MB is Kokoro's 254,000-word pronouncing dictionary | always |
+| EchoVoice itself | 8.5 MB to download, about 24 MB on disk (1.2 MB of it is the voice samples) — 13.5 MB of it is the neural runtime, 6 MB is Kokoro's 254,000-word pronouncing dictionary | always |
 | Kokoro model | 92 MB, once | when you pick Kokoro and agree to the download |
 | each Kokoro voice | 0.5 MB | when you pick it |
 | Piper engine (Windows and Linux) | 39 MB, once | when you pick Piper and agree |
@@ -269,6 +270,8 @@ Nothing, apart from the downloads you agree to and, if you bring a key, the clou
 Other extensions can speak through EchoVoice with one command, `echovoice.speakText`. Pass a string, or `{ text, source: "milo" }`. It returns a promise that resolves `true` when the line finished playing and `false` when it was muted, dropped or stopped, so a question and its answer never overlap. Every line through this door is Milo speaking: it shows his name in the status bar, follows his mute row and uses his voice. Lines longer than 4,000 characters are cut there. The shape changes only with a day's notice in the changelog.
 
 For a fixed notice, `echovoice.notice({ kind, id? })` has Milo say a line EchoVoice owns: `"recording"` is "This meeting is being recorded." and `"recording-stopped"` is "Recording has stopped." It goes next in line without cutting what is playing, is said once per `id` on each machine, and never opens the microphone. It resolves `{ ok, reason? }` (`muted`, `milo-muted`, `unknown-kind`, `repeat`, `busy` or `failed`) when the line is done, and never throws. At most two notices wait at once and six are accepted an hour, so no caller can keep the person's replies waiting. EchoLive uses it so both people hear that a meeting is recorded; the on-screen banner remains the notice of record.
+
+A calling extension can quiet Milo with `echovoice.callState({ inCall })`: `true` when a call starts, again at least every three minutes while it lasts, and `false` when it ends. While a call is on, partners' replies aren't read aloud in any window, and nothing held back plays afterwards; `speakText`, the notice, samples and Replay still speak. It takes a real boolean only, resolves `{ ok: true }` or `{ ok: false, why: "bad-request" }`, never throws, and nothing about the call is passed. EchoLive uses it so Milo doesn't talk over a meeting.
 
 ## Feedback
 

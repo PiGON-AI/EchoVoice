@@ -55,9 +55,10 @@ licensed; **no GPL or other copyleft code is bundled**.
   Kokoro model distribution, Apache-2.0 (see below).
 
 - **Three Halloween sounds** — the sounds the Halloween voices make when they
-  are done speaking, shipped as `media/halloween/` (`witch.wav`, `pumpkin.wav`,
-  `ghost.wav`), converted to 24 kHz mono and played trimmed and at a low level
-  inside the voice feature only; they are never offered on their own. All three
+  are done speaking. Since 1.4.0 they are no longer shipped as files; they are
+  heard only at the end of the Halloween voice samples (`media/previews/`),
+  converted to 24 kHz mono, trimmed and at a low level, inside the voice feature
+  only; they are never offered on their own. All three
   are from Pixabay under the
   [Pixabay Content License](https://pixabay.com/service/license-summary/)
   (free to use and modify, no attribution required; we credit them anyway):
@@ -68,14 +69,23 @@ licensed; **no GPL or other copyleft code is bundled**.
   and "Ghost Horror Sound" by DRAGON-STUDIO
   ([pixabay.com/sound-effects/horror-ghost-horror-sound-382709](https://pixabay.com/sound-effects/horror-ghost-horror-sound-382709/)).
   The voices themselves are blends of Kokoro's own voices (Apache-2.0, below).
-- **One Thanksgiving sound** — the Turkey's gobble when he is done speaking,
-  shipped as `media/thanksgiving/turkey.wav`, converted to 24 kHz mono and
-  played trimmed and at a low level inside the voice feature only; it is never
+- **One Thanksgiving sound** — the Turkey's gobble when he is done speaking.
+  Since 1.4.0 it is no longer shipped as a file; it is heard only at the end of
+  the Turkey's voice sample (`media/previews/`), converted to 24 kHz mono,
+  trimmed and at a low level, inside the voice feature only; it is never
   offered on its own. From Pixabay under the
   [Pixabay Content License](https://pixabay.com/service/license-summary/)
   (no attribution required; no author was listed with the file). The
   Pilgrim's and the Pumpkin's voices have no sound. All three Thanksgiving
   voices are blends of Kokoro's own voices (Apache-2.0, below).
+- **Three Christmas sounds** — the sounds Santa, the Elf and Blitzen make when
+  they are done speaking, shipped as `media/christmas/` (`santa.wav`,
+  `elf.wav`, `blitzen.wav`), converted to 24 kHz mono and played trimmed and at
+  a low level inside the voice feature only; they are never offered on their
+  own. All three are from Pixabay under the
+  [Pixabay Content License](https://pixabay.com/service/license-summary/)
+  (no attribution required; their titles were not recorded). All three
+  Christmas voices are blends of Kokoro's own voices (Apache-2.0, below).
 - **Voice previews** — `media/previews/*.mp3`, a short sample of each
   Kokoro voice made by EchoVoice with Kokoro (Apache-2.0, below). The seasonal
   samples end with the same Pixabay sounds listed above, inside the feature
