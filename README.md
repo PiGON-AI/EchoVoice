@@ -28,7 +28,7 @@ Built for **Claude Code**, **Codex CLI**, **Gemini / Antigravity**, and **Kimi C
 - 🎤 **Voice input for EchoAvatar's push-to-talk** — hold the button in Milo's window, speak, and Milo answers. EchoVoice provides the speech-to-text pack (about 150 MB, once, after one card that names the size); EchoAvatar listens; what you say is transcribed on your machine. *Prepare voice input* in the menu downloads it ahead of time.
 - 📖 **Teach Milo a word** — a name the voices say wrong, fixed in two questions from the menu; Milo says it back so you hear it before you keep it.
 - ✂️ **Sentence cap** — off by default, so a spoken reply is read to the end; set N to hear only the first N sentences of long answers. (Which replies are spoken at all is the speak mode: *important* by default, which skips progress chatter.)
-- 🔇 **One-click mute** — status bar toggle, always visible. It mutes this window until you reload it; to keep EchoVoice quiet for good, turn off `echovoice.enabled` in Settings.
+- 🔇 **Quick mute** — click 🔊 in the status bar, then *Mute*. It mutes this window until you reload it; to keep EchoVoice quiet for good, turn off `echovoice.enabled` in Settings.
 - 📋 **Copy last response** — the full text, straight to your clipboard.
 - 📄 **Export transcript** — turn any saved Claude Code conversation into a clean Markdown file.
 
@@ -64,7 +64,7 @@ EchoMemory is Milo's memory. Save notes for yourself, project by project, and Mi
 2. Open a Claude Code session in VS Code and ask it anything.
 3. When the response lands, EchoVoice speaks. That's it.
 
-Click the **🔊 EchoVoice** item in the status bar to mute or unmute this window (a reload brings back your Settings choice, `echovoice.enabled`). Unmuting also clears an "off" saved in your Settings by an older version, so EchoVoice doesn't start muted again.
+Click the **🔊 EchoVoice** item in the status bar to open its menu, then *Mute* or *Unmute* for this window (a reload brings back your Settings choice, `echovoice.enabled`). Unmuting also clears an "off" saved in your Settings by an older version, so EchoVoice doesn't start muted again.
 
 **Take the guided tour** — a five-step walkthrough with a narrated intro by
 Milo (just under three minutes, full transcript included). It opens by
@@ -101,7 +101,8 @@ EchoVoice uses OpenAI's live model (`gpt-realtime-2.1-mini`), told to read each 
 
 | Command | What it does |
 | --- | --- |
-| EchoVoice: Toggle Voice On/Off | Mute / unmute (same as the status bar click) |
+| EchoVoice: Toggle Voice On/Off | Mute / unmute this window (same as *Mute* in the status-bar menu) |
+| EchoVoice: Choose Talking Speed | 1×, 1.25×, 1.5× or 2×, for every voice |
 | EchoVoice: Speak Last Response | Replay the most recent response |
 | EchoVoice: Stop Speaking | Cut the current speech immediately |
 | EchoVoice: Copy Last Response | Copy the full last response to the clipboard |

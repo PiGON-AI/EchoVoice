@@ -3,7 +3,7 @@
 First stop, always: **View → Output → pick "EchoVoice"** in the dropdown. EchoVoice logs every decision — which folders it watches (and whether they exist), every spoken utterance (`speak: source=… chars=… cap=…`), every fallback and its reason, and, on the free voices, how long each reply waited on the engine (`kokoro: pace`). Timestamps are your local time. Most mysteries end there.
 
 ## No sound at all
-- Is the **🔊 EchoVoice** item in the status bar? Click it — is it muted?
+- Is the **🔊 EchoVoice** item in the status bar? Click it: if the menu offers *Unmute*, this window is muted.
 - **Starts muted after every reload?** An older version saved your mute in Settings. Since 1.1.0, unmuting clears that saved "off", and EchoVoice asks once at start whether to turn it on. To fix it by hand, remove `"echovoice.enabled": false` from your User Settings (JSON).
 - Does the Output channel exist? If there's no "EchoVoice" channel at all, the extension never activated — see [Installed but never activates](#installed-but-never-activates).
 - EchoVoice only speaks messages that arrive **after** it starts (plus anything a partner finished during a short restart, up to two minutes). Say something new to your agent.
@@ -11,7 +11,7 @@ First stop, always: **View → Output → pick "EchoVoice"** in the dropdown. Ec
 - The first Kokoro or Piper reply waits for a one-time download you approve on a consent card. If you dismissed the card, the status-bar menu → **Voice provider…** offers it again.
 
 ## It only reads a few sentences
-By default a reply is read to the end — the **sentence cap is 0** (everything). If replies stop early, a cap is set: status-bar menu → **Sentence cap… → Read everything**, or `echovoice.maxSentences` = 0.
+By default a reply is read to the end — the **sentence cap is 0** (everything). If replies stop early, a cap is set: status-bar menu → **How much to read… → Read everything**, or `echovoice.maxSentences` = 0.
 ⚠️ Settings are **per editor** — a cap set in VS Code does nothing in Antigravity/Cursor, and vice versa. The log line shows the effective cap on every utterance (`cap=0`).
 
 ## Kokoro pauses between sentences
@@ -40,7 +40,7 @@ Per-partner voices live in the engine's own list: `echovoice.kokoro.voices`, `ec
 Add it to `echovoice.pronunciations` (a map of word → how to say it). Our own reading rules are measured on real replies and improve every release; if a common developer word is read wrong, please report it with the sentence — that is how the rules get taught.
 
 ## Piper sounds robotic or garbled
-- Pick a better voice: status-bar menu → **Choose free Piper voice…** → **Ryan — US English (high quality)**.
+- Pick a better voice: Command Palette → **EchoVoice: Choose Free (Piper) Voice** → **Ryan — US English (high quality)**.
 - Pacing: raise `echovoice.piper.sentencePause` (0.35 → 0.5) for a calmer read; `echovoice.piper.speed` for tempo. If you've picked a speed in the menu's *Talking speed*, that one wins.
 - Per-agent voices under Piper must be **Piper keys** (like `en_US-bryce-medium`) in `echovoice.piper.voices`.
 
