@@ -32,13 +32,15 @@ the 92 MB — that's expected and it downloads once.
 
 **3. Show the controls.** Everything lives in the **🔊 status-bar menu**, in four
 groups: Speaking (mute, Stop, Replay with Copy inside), Voices (provider,
-per-partner voices, mute partners, how much to read), Words and voice input
+per-partner voices, mute partners, how much to read, talking speed), Words and voice input
 (Teach Milo a word, Prepare voice input), and Help (Milo's office, the log,
 Report a problem, Suggest an idea).
 By default EchoVoice speaks what matters (`echovoice.speakMode` is
 `important`: questions, blockers, errors and final answers, not progress
 chatter); `everything` speaks every reply, and `echovoice.maxSentences`
-trims long ones if they prefer highlights.
+trims long ones if they prefer highlights. If the voice is too slow for them,
+menu → **Talking speed** (`echovoice.talkingSpeed`: 1, 1.25, 1.5 or 2) covers
+every voice from the next reply on.
 
 **4. Give each partner a voice.** Menu → **Per-partner voices** — so Claude,
 Codex, Gemini and Kimi each sound like themselves.
@@ -89,11 +91,12 @@ Codex, Gemini and Kimi each sound like themselves.
   menu → *Per-partner voices*. Halloween (1.2.0): `halloween_witch`,
   `halloween_pumpkin`, `halloween_ghost`. Thanksgiving (1.3.0):
   `thanksgiving_pilgrim`, `thanksgiving_pumpkin`, `thanksgiving_turkey`.
-  Christmas (1.4.0, on December 1 through January 1): `christmas_santa`,
-  `christmas_elf`, `christmas_blitzen`. The
+  Christmas (1.4.0): `christmas_santa`, `christmas_elf`, `christmas_blitzen`,
+  and New Year (1.5.0): `newyear_midnight`, the Midnight Host, in the same
+  group, on December 1 through January 6. The
   season that is on sits at the top; the others are in one group below the
   everyday voices, and none of them expire. They need the Kokoro model like
-  every Kokoro voice. Santa, the Elf and Blitzen end every reply with a sound;
+  every Kokoro voice. Santa, the Elf, Blitzen and the Midnight Host end every reply with a sound;
   `echovoice.halloween.endSound = false` keeps the voices and drops the
   sounds. Since 1.4.0 the Halloween and Thanksgiving voices speak without
   their sounds (those return later as season packs); that's expected.

@@ -86,6 +86,15 @@ licensed; **no GPL or other copyleft code is bundled**.
   [Pixabay Content License](https://pixabay.com/service/license-summary/)
   (no attribution required; their titles were not recorded). All three
   Christmas voices are blends of Kokoro's own voices (Apache-2.0, below).
+- **The New Year sound** — the cheering and party blower the Midnight Host
+  makes when he is done speaking, two sounds mixed into one and shipped as
+  `media/christmas/midnight.wav`, converted to 24 kHz mono and played at a
+  low level inside the voice feature only; never offered on its own. Both are
+  from Pixabay under the
+  [Pixabay Content License](https://pixabay.com/service/license-summary/)
+  (no attribution required; saved as "cheers" and "party blower", their
+  titles were not recorded). The Midnight Host's voice is a blend of Kokoro's
+  own voices (Apache-2.0, below).
 - **Voice previews** — `media/previews/*.mp3`, a short sample of each
   Kokoro voice made by EchoVoice with Kokoro (Apache-2.0, below). The seasonal
   samples end with the same Pixabay sounds listed above, inside the feature

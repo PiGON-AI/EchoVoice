@@ -14,7 +14,7 @@ Built for **Claude Code**, **Codex CLI**, **Gemini / Antigravity**, and **Kimi C
 
 - 🔊 **Speaks new responses automatically** — watches your partners' conversation transcripts and reads each new reply aloud.
 - 🎙️ **Six voices to choose from.** Cloud voices with your own key: ElevenLabs, Fish Audio and OpenAI. Best free and private, and the default we recommend: Kokoro. On a Mac the choices are Kokoro, the three cloud voices and the system voices; Piper is Windows and Linux.
-  - **Kokoro** (recommended) — free, local, and the most natural of the free options. Twenty-nine voices (US / UK, male and female), plus nine seasonal voices, three each for Halloween, Thanksgiving and Christmas (below). They share one model that downloads once, 92 MB, and EchoVoice asks before spending a byte; after that it's offline, and each extra voice is half a megabyte. Runs the same on Windows, macOS (Intel and Apple Silicon), and Linux. **It works your CPU**: on a modern machine it flows; on an older or smaller one, long replies can pause between sentences while the next one is made — see *Kokoro and your machine* in the FAQ before you decide it's broken. It isn't; it's the machine.
+  - **Kokoro** (recommended) — free, local, and the most natural of the free options. Twenty-nine voices (US / UK, male and female), plus ten seasonal voices: three each for Halloween, Thanksgiving and Christmas, and one for the New Year (below). They share one model that downloads once, 92 MB, and EchoVoice asks before spending a byte; after that it's offline, and each extra voice is half a megabyte. Runs the same on Windows, macOS (Intel and Apple Silicon), and Linux. **It works your CPU**: on a modern machine it flows; on an older or smaller one, long replies can pause between sentences while the next one is made — see *Kokoro and your machine* in the FAQ before you decide it's broken. It isn't; it's the machine.
   - **Piper** (Windows and Linux) — free, local, *neural*, and much lighter on the machine: about 150 MB of memory while it speaks against Kokoro's 600 MB to 1 GB, and a sentence is made in a fraction of the time. Ten voices (US / UK / Scottish); the engine is 39 MB and each voice you pick is 63 to 121 MB, so on disk it is *not* the smaller choice — see *What it costs* below. The right pick for a slower machine. **Not offered on macOS:** the published Mac build never ran there (it is missing the libraries it needs), so a Mac speaks with Kokoro, and a Mac's own system voices are the light option.
   - **System voices** — free, offline, works out of the box (robotic on some systems). Also the automatic fallback if a local engine can't run, so you still hear your partner.
   - **ElevenLabs** — bring your own API key and voice ID for premium/cloned voices. The key is stored in VS Code's encrypted SecretStorage, never in settings files.
@@ -34,9 +34,9 @@ Built for **Claude Code**, **Codex CLI**, **Gemini / Antigravity**, and **Kimi C
 
 ## Seasonal voices
 
-Nine voices for the holidays, in *Per-partner voices* and *Choose Kokoro Voice*. Give one to a partner, or to Milo himself. Each is a blend of two Kokoro voices with its effect applied as it speaks, tuned by ear in a listening lab, not by numbers, and each has a play button so you can hear it first. The season that's on sits at the top of the list; the others wait in one group below the everyday voices. A seasonal voice never expires: the one you picked keeps speaking all year.
+Ten voices for the holidays, in *Per-partner voices* and *Choose Kokoro Voice*. Give one to a partner, or to Milo himself. Each is a blend of two Kokoro voices with its effect applied as it speaks, tuned by ear in a listening lab, not by numbers, and each has a play button so you can hear it first. The season that's on sits at the top of the list; the others wait in one group below the everyday voices. A seasonal voice never expires: the one you picked keeps speaking all year.
 
-- **Christmas:** **Santa**, the **Elf** and **Blitzen** the reindeer, each ending every reply with a sound of their own. Christmas runs from December 1 through New Year's Day.
+- **Christmas and New Year:** **Santa**, the **Elf** and **Blitzen** the reindeer, and the **Midnight Host** for the New Year (a countdown host who ends every reply with cheering and a party blower), each ending every reply with a sound of their own. The season runs from December 1 through January 6.
 - **Thanksgiving:** the **Pilgrim** (an old man's voice), the **Pumpkin** (warm and gentle) and the **Turkey**.
 - **Halloween:** the **Witch** (thin and sharp, a flutter at the edges), the **Pumpkin** (low and hollow, with a growl) and the **Ghost** (wavering in a cold hall).
 
@@ -127,6 +127,7 @@ EchoVoice uses OpenAI's live model (`gpt-realtime-2.1-mini`), told to read each 
 | `echovoice.sources.antigravity` | `true` | Speak Gemini / Antigravity sessions |
 | `echovoice.sources.kimi` | `true` | Speak Kimi Code sessions |
 | `echovoice.maxSentences` | `0` | Sentences spoken per response (0 = all, the default) |
+| `echovoice.talkingSpeed` | `1` | How fast replies are read, for every voice: `1`, `1.25`, `1.5` or `2` (menu → *Talking speed*). Once chosen, it takes the place of the Piper, Kokoro and System speeds below |
 | `echovoice.pronunciations` | `{}` | Teach voices your words: `{ "Zustand": "zoo shtand" }` |
 | `echovoice.readSymbols` | `false` | Speak code symbols as words (`=>` → "arrow") |
 | `echovoice.announceUpdates` | `true` | One small toast after an update, naming what changed — never a release page |
@@ -145,7 +146,7 @@ EchoVoice uses OpenAI's live model (`gpt-realtime-2.1-mini`), told to read each 
 | `echovoice.openai.longReplies` | `summarize` | OpenAI and long replies: `summarize` ("In short: …") or `read` word for word |
 | `echovoice.openai.model` | `gpt-realtime-2.1-mini` | OpenAI live model |
 | `echovoice.kokoro.voices` | `{}` | Per-partner Kokoro voices — easiest from the menu → *Per-partner voices*. The key `milo` is Milo's own voice: he keeps one, in whichever engine's list holds it, and the menu clears the others when you pick |
-| `echovoice.halloween.endSound` | `true` | The seasonal voices with a sound (Santa, the Elf, Blitzen) end every reply with it; off keeps the voice without the sound |
+| `echovoice.halloween.endSound` | `true` | The seasonal voices with a sound (Santa, the Elf, Blitzen, the Midnight Host) end every reply with it; off keeps the voice without the sound |
 | `echovoice.piper.voices` | `{}` | Per-partner Piper voices, e.g. `{ "codex": "en_US-bryce-medium" }` |
 | `echovoice.elevenlabs.voices` | `{}` | Per-partner ElevenLabs voice IDs |
 | `echovoice.fishaudio.voices` | `{}` | Per-partner Fish Audio voice IDs |
@@ -177,7 +178,7 @@ Measured, not guessed — on a 24-core laptop running Windows 11, on 2026-09-23,
 
 | What | Size | When |
 |---|---|---|
-| EchoVoice itself | 8.5 MB to download, about 24 MB on disk (1.2 MB of it is the voice samples) — 13.5 MB of it is the neural runtime, 6 MB is Kokoro's 254,000-word pronouncing dictionary | always |
+| EchoVoice itself | 8.7 MB to download, about 24 MB on disk (1.2 MB of it is the voice samples, 0.5 MB the holiday sounds) — 13.5 MB of it is the neural runtime, 6 MB is Kokoro's 254,000-word pronouncing dictionary | always |
 | Kokoro model | 92 MB, once | when you pick Kokoro and agree to the download |
 | each Kokoro voice | 0.5 MB | when you pick it |
 | Piper engine (Windows and Linux) | 39 MB, once | when you pick Piper and agree |
@@ -211,7 +212,7 @@ Nothing, apart from the downloads you agree to and, if you bring a key, the clou
 
 ## A quick look
 
-**Everything lives in the status bar** — one click opens the menu, in four groups: *Speaking* (mute, Stop, Replay with Copy inside), *Voices* (provider, per-partner voices, mute partners, how much to read), *Words and voice input* (Teach Milo a word, Prepare voice input) and *Help* (Get help from Milo, Show the EchoVoice log, Report a problem, Suggest an idea):
+**Everything lives in the status bar** — one click opens the menu, in four groups: *Speaking* (mute, Stop, Replay with Copy inside), *Voices* (provider, per-partner voices, mute partners, how much to read, talking speed), *Words and voice input* (Teach Milo a word, Prepare voice input) and *Help* (Get help from Milo, Show the EchoVoice log, Report a problem, Suggest an idea):
 
 <img src="images/quick-menu.png" width="760" alt="The EchoVoice quick menu, opened from the highlighted status-bar item" />
 
@@ -238,6 +239,7 @@ Nothing, apart from the downloads you agree to and, if you bring a key, the clou
 ## Tips
 
 - **Give each partner its own voice** (status-bar menu → *Per-partner voices*) so you always know who's talking without looking.
+- **Too slow for you?** Status-bar menu → *Talking speed*: 1×, 1.25×, 1.5× or 2×, for every voice, starting with the next reply.
 - **Want every word?** — EchoVoice speaks the important parts by default (`echovoice.speakMode`); set it to `everything` to hear progress chatter too.
 - **Teach it your words** — menu → *Teach Milo a word*: the word as written, then how it sounds ("zoo shtand"); Milo says it back. It's stored in `echovoice.pronunciations` and works with every voice.
 - **Mute the noisy ones** — menu → *Mute specific partners* to hear just one or two.

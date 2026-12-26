@@ -41,7 +41,7 @@ Add it to `echovoice.pronunciations` (a map of word → how to say it). Our own 
 
 ## Piper sounds robotic or garbled
 - Pick a better voice: status-bar menu → **Choose free Piper voice…** → **Ryan — US English (high quality)**.
-- Pacing: raise `echovoice.piper.sentencePause` (0.35 → 0.5) for a calmer read; `echovoice.piper.speed` for tempo.
+- Pacing: raise `echovoice.piper.sentencePause` (0.35 → 0.5) for a calmer read; `echovoice.piper.speed` for tempo. If you've picked a speed in the menu's *Talking speed*, that one wins.
 - Per-agent voices under Piper must be **Piper keys** (like `en_US-bryce-medium`) in `echovoice.piper.voices`.
 
 ## Installed but never activates
