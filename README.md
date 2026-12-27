@@ -217,13 +217,17 @@ Nothing, apart from the downloads you agree to and, if you bring a key, the clou
 
 <img src="images/quick-menu.png" width="760" alt="The EchoVoice quick menu, opened from the highlighted status-bar item" />
 
+**Talking speed** — four choices, for every voice at once:
+
+<img src="images/talking-speed.png" width="760" alt="The talking speed picker: 1×, 1.25×, 1.5× (current) and 2×" />
+
 **A voice per partner** — know who's talking without looking:
 
 <img src="images/per-partner-voices.png" width="760" alt="Per-partner voice picker: Claude Code, Codex, Gemini, and Kimi Code each with their own voice" />
 
 **Kokoro's 29 free local voices** — one 92 MB download, asked first, offline after:
 
-<img src="images/kokoro-voices.png" width="700" alt="The Kokoro voice picker listing free local neural voices" />
+<img src="images/kokoro-voices.png" width="700" alt="The Kokoro voice picker: the Christmas voices and the New Year Midnight Host above the free everyday voices" />
 
 **Milo's narrated intro** — audio plus a full transcript, works with the sound off:
 
