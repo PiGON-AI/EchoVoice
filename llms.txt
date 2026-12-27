@@ -51,11 +51,11 @@ regardless of this file.
   since 1.3.0 three Thanksgiving voices built the same way, Pilgrim, Pumpkin
   and Turkey, the Turkey with a gobble 0.5 s after his last word; since 1.4.0
   three Christmas voices, Santa, the Elf and Blitzen, each with its sound
-  bundled (season December 1 through January 6 since 1.5.0), and the Halloween and
+  bundled (season December 1 through January 6 since 1.5.1), and the Halloween and
   Thanksgiving sounds are no longer in the package (they will return as
   season packs), so those voices speak without them; also since 1.4.0 Milo
   is quiet during an EchoLive call (echovoice.callState) and ElevenLabs
-  reads replies over 500 characters in pieces; since 1.5.0 one New Year
+  reads replies over 500 characters in pieces; since 1.5.1 one New Year
   voice, the Midnight Host, in the Christmas group with its sound (cheering
   and a party blower); seasonal voices never expire, and the season that is on sorts
   first in the pickers), Piper (free local neural TTS,
@@ -75,7 +75,9 @@ regardless of this file.
   for every provider. Milo's own lines (key `milo`) keep one voice in any engine,
   independent of the partners' provider; the default is the OS voice.
 - Doors for other extensions: `echovoice.speakText` (a string or
-  `{ text, source: "milo" }`; returns a promise, true when the line finished
+  `{ text, source: "milo" }`, optionally `meeting: true` (played by EchoVoice
+  itself during a call) or `neverInCall: true` (dropped during a call);
+  returns a promise, true when the line finished
   playing, false when muted, dropped or stopped; every line through it is
   Milo's) and `echovoice.whisperPack` (`{ mode: "ask" | "status" }`; returns
   the verified paths of the voice input engine and model, or a reason and the
@@ -126,7 +128,7 @@ regardless of this file.
   parses, the extension warns instead of failing silently.
 - Common support answers: only messages that arrive after activation are
   spoken; a sentence cap trims long responses (status-bar menu → How much to read); talking speed is 1x, 1.25x,
-  1.5x or 2x for every voice since 1.5.0 (menu → Talking speed,
+  1.5x or 2x for every voice since 1.5.1 (menu → Talking speed,
   echovoice.talkingSpeed; pitch is kept); code blocks
   are skipped by design. See README.md here and TROUBLESHOOTING.md in the
   public repository (github.com/PiGON-AI/EchoVoice).

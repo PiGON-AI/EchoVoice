@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.5.0
+## 1.5.1
 
 > **Milo says:** Happy New Year! The Midnight Host just joined Santa, the Elf and Blitzen: he counts down like it's midnight and finishes every reply with cheering and a party blower. The holidays now last until January 6. And if I talk too slowly for you, you can speed me up: 1.25×, 1.5× or 2×.
 
@@ -9,6 +9,8 @@
 - **A New Year voice: the Midnight Host.** Status-bar menu → *Per-partner voices*, or *Choose Kokoro Voice*. A countdown host, a blend of two Kokoro voices tuned by ear in the listening lab, with a ▶ sample. He ends every reply with cheering and a party blower; `echovoice.halloween.endSound` turns the sound off and keeps the voice. Like every seasonal voice, he never expires. With EchoAvatar's New Year build, Milo wears his costume when he speaks.
 - **The holidays run through January 6.** The Christmas voices and the Midnight Host stay at the top of the voice list until Three Kings' Day (it was January 1), in one group called *Christmas and New Year*. EchoAvatar's seasons change the same way.
 - **Choose how fast replies are read: 1×, 1.25×, 1.5× or 2×.** You told us the voices were too slow. Status-bar menu → *Talking speed*: one choice for every voice and every partner, starting with the next reply, and the voice keeps its pitch. Until you choose, nothing changes; once you do, it takes the place of the separate Kokoro, Piper and System voice speed settings. The seasonal end sounds and the ▶ samples stay at their own pace.
+- **Heard in the meeting.** During an EchoLive call, Milo's window is silent on purpose, so lines meant for the meeting could play there without anyone hearing them. EchoVoice now plays those itself: the spoken recording notice and, with EchoLive's New Year build, the chat messages Milo reads. His other lines stay as they were.
+- **For extension authors:** `echovoice.speakText` takes two new marks, each exactly `true`. `meeting: true` is for the people in a call: EchoVoice plays it itself, never in EchoAvatar's window. `neverInCall: true` is the opposite: the line is dropped during a call, stopped if one starts, and resolves `false`. If both are set, `neverInCall` wins.
 
 ## 1.4.0
 

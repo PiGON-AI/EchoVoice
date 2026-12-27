@@ -92,7 +92,7 @@ Codex, Gemini and Kimi each sound like themselves.
   `halloween_pumpkin`, `halloween_ghost`. Thanksgiving (1.3.0):
   `thanksgiving_pilgrim`, `thanksgiving_pumpkin`, `thanksgiving_turkey`.
   Christmas (1.4.0): `christmas_santa`, `christmas_elf`, `christmas_blitzen`,
-  and New Year (1.5.0): `newyear_midnight`, the Midnight Host, in the same
+  and New Year (1.5.1): `newyear_midnight`, the Midnight Host, in the same
   group, on December 1 through January 6. The
   season that is on sits at the top; the others are in one group below the
   everyday voices, and none of them expire. They need the Kokoro model like
@@ -102,8 +102,10 @@ Codex, Gemini and Kimi each sound like themselves.
   their sounds (those return later as season packs); that's expected.
 - **During an EchoLive call Milo is quiet** (1.4.0): partners' replies
   aren't read aloud in any window until the call ends, and aren't saved for
-  later. That's not a bug. If EchoLive closed without ending the call, it
-  lifts within three minutes. With EchoAvatar, Milo wears the
+  later. That's not a bug. Since 1.5.1 the recording notice and the
+  chat messages Milo reads for the meeting (EchoLive's New Year build) are
+  heard even with EchoAvatar's window open. If EchoLive closed without
+  ending the call, the quiet lifts within three minutes. With EchoAvatar, Milo wears the
   costume of the voice that is speaking; a partner-only pick dresses him too.
 - **After installing a dev or same-version VSIX, reload the window** before
   testing; the old code keeps running until then.
